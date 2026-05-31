@@ -12,7 +12,7 @@ public class DBConnection {
     private static final String USER = "postgres";
 
     // ΚΩΔΙΚΟ ΠΟΥ ΟΡΙΣΑ ΚΑΤΑ ΤΗΝ ΕΓΚΑΤΑΣΤΑΣΗ ΤΗΣ POSTGRESQL
-    private static final String PASSWORD = "postgres";
+    private static final String PASSWORD = "put your password here";
 
     public static Connection getConnection() throws SQLException {
         try {

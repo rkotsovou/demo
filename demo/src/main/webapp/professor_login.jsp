@@ -1,10 +1,10 @@
 <%@ page contentType="text/html;charset=UTF-8" language="java" %>
 <html>
 <head>
-    <title>Γραμματεία - Login</title>
+    <title>Καθηγητής - Login</title>
 </head>
 <body style="font-family:Arial; padding:40px;">
-    <h2>Σύνδεση Γραμματείας</h2>
+    <h2>Σύνδεση Καθηγητή</h2>
 
     <%-- Εμφάνιση μηνύματος λάθους αν υπάρχει --%>
     <% String errorMessage = (String) request.getAttribute("errorMessage"); %>
